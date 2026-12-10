@@ -1,0 +1,2792 @@
+{
+  "checked": "2026-12-10",
+  "journals": {
+    "expert": {
+      "name": "Expert Systems with Applications",
+      "issn": [
+        "0957-4174"
+      ],
+      "issn_sources": [
+        "https://api.crossref.org/works/10.1016/s0957-4174(01)00017-3",
+        "https://api.crossref.org/works/10.1016/j.eswa.2008.07.073"
+      ]
+    },
+    "asian": {
+      "name": "Asian Journal of Information Technology",
+      "issn": [
+        "1682-3915"
+      ],
+      "issn_sources": []
+    },
+    "ijcnaa": {
+      "name": "International Journal of Computational and Numerical Analysis and Applications",
+      "issn": [],
+      "issn_sources": []
+    },
+    "fund": {
+      "name": "Fundamenta Informaticae",
+      "issn": [
+        "0169-2968",
+        "1875-8681"
+      ],
+      "issn_sources": [
+        "https://api.crossref.org/works/10.3233/fun-2005-65404",
+        "https://api.crossref.org/works/10.3233/fun-2007-761-204",
+        "https://api.crossref.org/works/10.3233/fi-2009-0060"
+      ]
+    },
+    "prl": {
+      "name": "Pattern Recognition Letters",
+      "issn": [
+        "0167-8655"
+      ],
+      "issn_sources": [
+        "https://api.crossref.org/works/10.1016/j.patrec.2005.09.006"
+      ]
+    },
+    "jss": {
+      "name": "Journal of Systems and Software",
+      "issn": [
+        "0164-1212"
+      ],
+      "issn_sources": [
+        "https://api.crossref.org/works/10.1016/j.jss.2005.11.576",
+        "https://api.crossref.org/works/10.1016/j.jss.2006.03.035",
+        "https://api.crossref.org/works/10.1016/j.jss.2010.04.072",
+        "https://api.crossref.org/works/10.1016/j.jss.2015.04.085"
+      ]
+    },
+    "pria": {
+      "name": "Pattern Recognition and Image Analysis",
+      "issn": [
+        "1054-6618",
+        "1555-6212"
+      ],
+      "issn_sources": [
+        "https://api.crossref.org/works/10.1134/s1054661806030187"
+      ]
+    },
+    "ipm": {
+      "name": "Information Processing & Management",
+      "issn": [
+        "0306-4573"
+      ],
+      "issn_sources": [
+        "https://api.crossref.org/works/10.1016/j.ipm.2006.07.014"
+      ]
+    },
+    "ijicic": {
+      "name": "International Journal of Innovative Computing, Information and Control",
+      "issn": [
+        "1349-4198"
+      ],
+      "issn_sources": []
+    },
+    "ivc": {
+      "name": "Image and Vision Computing",
+      "issn": [
+        "0262-8856"
+      ],
+      "issn_sources": [
+        "https://api.crossref.org/works/10.1016/j.imavis.2007.07.011"
+      ]
+    },
+    "ijsip": {
+      "name": "International Journal of Signal Processing, Image Processing and Pattern Recognition",
+      "issn": [
+        "2005-4254"
+      ],
+      "issn_sources": []
+    },
+    "ijihmsp": {
+      "name": "Journal of Information Hiding and Multimedia Signal Processing",
+      "issn": [
+        "2073-4212",
+        "2073-4239"
+      ],
+      "issn_sources": []
+    },
+    "networks": {
+      "name": "Journal of Networks",
+      "issn": [
+        "1796-2056"
+      ],
+      "issn_sources": [
+        "https://api.crossref.org/works/10.4304/jnw.6.3.400-407"
+      ]
+    },
+    "communication": {
+      "name": "Journal of Communication and Computer",
+      "issn": [
+        "1548-7709"
+      ],
+      "issn_sources": []
+    },
+    "aans": {
+      "name": "Advances in Artificial Neural Systems",
+      "issn": [
+        "1687-7594",
+        "1687-7608"
+      ],
+      "issn_sources": [
+        "https://api.crossref.org/works/10.1155/2012/835903"
+      ]
+    },
+    "mta": {
+      "name": "Multimedia Tools and Applications",
+      "issn": [
+        "1380-7501",
+        "1573-7721"
+      ],
+      "issn_sources": [
+        "https://api.crossref.org/works/10.1007/s11042-013-1369-0",
+        "https://api.crossref.org/works/10.1007/s11042-015-2463-2",
+        "https://api.crossref.org/works/10.1007/s11042-015-3168-2",
+        "https://api.crossref.org/works/10.1007/s11042-016-3689-3",
+        "https://api.crossref.org/works/10.1007/s11042-016-3960-7",
+        "https://api.crossref.org/works/10.1007/s11042-016-4135-2",
+        "https://api.crossref.org/works/10.1007/s11042-019-07904-7",
+        "https://api.crossref.org/works/10.1007/s11042-023-17532-x"
+      ]
+    },
+    "signal": {
+      "name": "Signal Processing",
+      "issn": [
+        "0165-1684",
+        "1872-7557"
+      ],
+      "issn_sources": [
+        "https://api.crossref.org/works/10.1016/j.sigpro.2014.04.001",
+        "https://api.crossref.org/works/10.1016/j.sigpro.2014.08.022",
+        "https://api.crossref.org/works/10.1016/j.sigpro.2015.03.017",
+        "https://api.crossref.org/works/10.1016/j.sigpro.2017.07.025",
+        "https://api.crossref.org/works/10.1016/j.sigpro.2025.110030"
+      ]
+    },
+    "aiss": {
+      "name": "Advances in Information Sciences and Service Sciences",
+      "issn": [
+        "1976-3700"
+      ],
+      "issn_sources": []
+    },
+    "ijcse": {
+      "name": "International Journal of Computer & Software Engineering",
+      "issn": [
+        "2456-4451"
+      ],
+      "issn_sources": [
+        "https://api.crossref.org/works/10.15344/2456-4451/2016/102"
+      ]
+    },
+    "optik": {
+      "name": "Optik",
+      "issn": [
+        "0030-4026"
+      ],
+      "issn_sources": [
+        "https://api.crossref.org/works/10.1016/j.ijleo.2016.11.176"
+      ]
+    },
+    "symmetry": {
+      "name": "Symmetry",
+      "issn": [
+        "2073-8994"
+      ],
+      "issn_sources": [
+        "https://api.crossref.org/works/10.3390/sym9100223",
+        "https://api.crossref.org/works/10.3390/sym10010013",
+        "https://api.crossref.org/works/10.3390/sym10120764",
+        "https://api.crossref.org/works/10.3390/sym14071405"
+      ]
+    },
+    "ijase": {
+      "name": "International Journal of Applied Science and Engineering",
+      "issn": [
+        "1727-2394",
+        "1727-7841"
+      ],
+      "issn_sources": [
+        "https://api.crossref.org/works/10.6703/ijase.202109_18(5).011"
+      ]
+    },
+    "computational": {
+      "name": "International Journal of Computational Science and Engineering",
+      "issn": [
+        "1742-7185",
+        "1742-7193"
+      ],
+      "issn_sources": [
+        "https://api.crossref.org/works/10.1504/ijcse.2020.109413"
+      ]
+    },
+    "access": {
+      "name": "IEEE Access",
+      "issn": [
+        "2169-3536"
+      ],
+      "issn_sources": [
+        "https://api.crossref.org/works/10.1109/access.2020.2994244",
+        "https://api.crossref.org/works/10.1109/access.2023.3261331"
+      ]
+    },
+    "soft": {
+      "name": "Soft Computing",
+      "issn": [
+        "1432-7643",
+        "1433-7479"
+      ],
+      "issn_sources": [
+        "https://api.crossref.org/works/10.1007/s00500-020-05129-7"
+      ]
+    },
+    "embedded": {
+      "name": "International Journal of Embedded Systems",
+      "issn": [
+        "1741-1068",
+        "1741-1076"
+      ],
+      "issn_sources": [
+        "https://api.crossref.org/works/10.1504/ijes.2021.117943"
+      ]
+    },
+    "joc": {
+      "name": "Journal of Computers",
+      "issn": [
+        "1991-1599"
+      ],
+      "issn_sources": [
+        "https://www.csroc.org.tw/journal.jsp?ID=204"
+      ]
+    },
+    "entropy": {
+      "name": "Entropy",
+      "issn": [
+        "1099-4300"
+      ],
+      "issn_sources": [
+        "https://api.crossref.org/works/10.3390/e23050577"
+      ]
+    },
+    "jisa": {
+      "name": "Journal of Information Security and Applications",
+      "issn": [
+        "2214-2126",
+        "2214-2134"
+      ],
+      "issn_sources": [
+        "https://api.crossref.org/works/10.1016/j.jisa.2022.103276",
+        "https://api.crossref.org/works/10.1016/j.jisa.2025.104055"
+      ]
+    },
+    "education": {
+      "name": "Informatics in Education",
+      "issn": [
+        "1648-5831",
+        "2335-8971"
+      ],
+      "issn_sources": [
+        "https://api.crossref.org/works/10.15388/infedu.2024.07"
+      ]
+    },
+    "visual": {
+      "name": "The Visual Computer",
+      "issn": [
+        "0178-2789",
+        "1432-2315"
+      ],
+      "issn_sources": [
+        "https://api.crossref.org/works/10.1007/s00371-023-03050-2"
+      ]
+    },
+    "engproc": {
+      "name": "Engineering Proceedings",
+      "issn": [
+        "2673-4591"
+      ],
+      "issn_sources": []
+    },
+    "ccisa": {
+      "name": "資訊安全通訊 / Communications of the CCISA",
+      "issn": [
+        "1729-6056"
+      ],
+      "issn_sources": []
+    },
+    "ijait": {
+      "name": "International Journal of Advanced Information Technologies",
+      "issn": [
+        "1996-2568"
+      ],
+      "issn_sources": []
+    },
+    "chaoyang": {
+      "name": "朝陽學報 / The Journal of Chaoyang University of Technology",
+      "issn": [
+        "1026-244X"
+      ],
+      "issn_sources": []
+    },
+    "joc-finland": {
+      "name": "Journal of Computers",
+      "issn": [
+        "1796-203X"
+      ],
+      "issn_sources": []
+    },
+    "medical": {
+      "name": "醫檢會報",
+      "issn": [],
+      "issn_sources": []
+    },
+    "society": {
+      "name": "資訊、科技與社會 / Journal of Information, Technology and Society",
+      "issn": [
+        "1682-8054"
+      ],
+      "issn_sources": []
+    }
+  },
+  "metrics": {
+    "expert:2001": {
+      "journal": "expert",
+      "year": 2001,
+      "jcr": null,
+      "sjr": {
+        "year": 2001,
+        "value": 0.297,
+        "source_id": "24201",
+        "best": {
+          "category": "Engineering (miscellaneous)",
+          "rank": 81,
+          "total": 256,
+          "percentage": 31.64
+        },
+        "all_categories": [
+          {
+            "category": "Engineering (miscellaneous)",
+            "rank": 81,
+            "total": 256,
+            "percentage": 31.64
+          },
+          {
+            "category": "Artificial Intelligence",
+            "rank": 62,
+            "total": 91,
+            "percentage": 68.13
+          },
+          {
+            "category": "Computer Science Applications",
+            "rank": 164,
+            "total": 244,
+            "percentage": 67.21
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2001&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=24201&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "2c35bd1b84fb47d61982c859148305c2d45b9e5930d08454ba17186ca79a8f26"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "asian:2004": {
+      "journal": "asian",
+      "year": 2004,
+      "jcr": null,
+      "sjr": null,
+      "issn_status": "original-record",
+      "issn_pending": false
+    },
+    "ijcnaa:2004": {
+      "journal": "ijcnaa",
+      "year": 2004,
+      "jcr": null,
+      "sjr": null,
+      "issn_status": "original-record",
+      "issn_pending": true
+    },
+    "fund:2005": {
+      "journal": "fund",
+      "year": 2005,
+      "jcr": null,
+      "sjr": {
+        "year": 2005,
+        "value": 0.447,
+        "source_id": "28474",
+        "best": {
+          "category": "Information Systems",
+          "rank": 77,
+          "total": 141,
+          "percentage": 54.61
+        },
+        "all_categories": [
+          {
+            "category": "Algebra and Number Theory",
+            "rank": 34,
+            "total": 45,
+            "percentage": 75.56
+          },
+          {
+            "category": "Computational Theory and Mathematics",
+            "rank": 53,
+            "total": 80,
+            "percentage": 66.25
+          },
+          {
+            "category": "Information Systems",
+            "rank": 77,
+            "total": 141,
+            "percentage": 54.61
+          },
+          {
+            "category": "Theoretical Computer Science",
+            "rank": 56,
+            "total": 89,
+            "percentage": 62.92
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2005&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=28474&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "6b6c9f9725442d8364880f0c1c2e8bb239281812c26fd5360187936b6ab07818"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "prl:2006": {
+      "journal": "prl",
+      "year": 2006,
+      "jcr": null,
+      "sjr": {
+        "year": 2006,
+        "value": 0.881,
+        "source_id": "24825",
+        "best": {
+          "category": "Software",
+          "rank": 53,
+          "total": 267,
+          "percentage": 19.85
+        },
+        "all_categories": [
+          {
+            "category": "Artificial Intelligence",
+            "rank": 25,
+            "total": 113,
+            "percentage": 22.12
+          },
+          {
+            "category": "Computer Vision and Pattern Recognition",
+            "rank": 8,
+            "total": 38,
+            "percentage": 21.05
+          },
+          {
+            "category": "Signal Processing",
+            "rank": 11,
+            "total": 42,
+            "percentage": 26.19
+          },
+          {
+            "category": "Software",
+            "rank": 53,
+            "total": 267,
+            "percentage": 19.85
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2006&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=24825&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "ca29fdba363650b2d635455248bd7809a7a055a11743d0dae0819eac2f34c715"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "jss:2006": {
+      "journal": "jss",
+      "year": 2006,
+      "jcr": null,
+      "sjr": {
+        "year": 2006,
+        "value": 0.463,
+        "source_id": "19309",
+        "best": {
+          "category": "Hardware and Architecture",
+          "rank": 42,
+          "total": 106,
+          "percentage": 39.62
+        },
+        "all_categories": [
+          {
+            "category": "Hardware and Architecture",
+            "rank": 42,
+            "total": 106,
+            "percentage": 39.62
+          },
+          {
+            "category": "Information Systems",
+            "rank": 82,
+            "total": 160,
+            "percentage": 51.25
+          },
+          {
+            "category": "Software",
+            "rank": 122,
+            "total": 267,
+            "percentage": 45.69
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2006&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=19309&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "ca29fdba363650b2d635455248bd7809a7a055a11743d0dae0819eac2f34c715"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "pria:2006": {
+      "journal": "pria",
+      "year": 2006,
+      "jcr": null,
+      "sjr": null,
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "fund:2007": {
+      "journal": "fund",
+      "year": 2007,
+      "jcr": null,
+      "sjr": {
+        "year": 2007,
+        "value": 0.54,
+        "source_id": "28474",
+        "best": {
+          "category": "Information Systems",
+          "rank": 79,
+          "total": 179,
+          "percentage": 44.13
+        },
+        "all_categories": [
+          {
+            "category": "Information Systems",
+            "rank": 79,
+            "total": 179,
+            "percentage": 44.13
+          },
+          {
+            "category": "Theoretical Computer Science",
+            "rank": 48,
+            "total": 97,
+            "percentage": 49.48
+          },
+          {
+            "category": "Algebra and Number Theory",
+            "rank": 33,
+            "total": 47,
+            "percentage": 70.21
+          },
+          {
+            "category": "Computational Theory and Mathematics",
+            "rank": 59,
+            "total": 87,
+            "percentage": 67.82
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2007&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=28474&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "684d6998ecb231ce30c10224bd946e2fb0875b6632289ad3a9ac450b327921bb"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "ipm:2007": {
+      "journal": "ipm",
+      "year": 2007,
+      "jcr": null,
+      "sjr": {
+        "year": 2007,
+        "value": 1.405,
+        "source_id": "12689",
+        "best": {
+          "category": "Library and Information Sciences",
+          "rank": 6,
+          "total": 163,
+          "percentage": 3.68
+        },
+        "all_categories": [
+          {
+            "category": "Computer Science Applications",
+            "rank": 32,
+            "total": 339,
+            "percentage": 9.44
+          },
+          {
+            "category": "Information Systems",
+            "rank": 19,
+            "total": 179,
+            "percentage": 10.61
+          },
+          {
+            "category": "Library and Information Sciences",
+            "rank": 6,
+            "total": 163,
+            "percentage": 3.68
+          },
+          {
+            "category": "Management Science and Operations Research",
+            "rank": 17,
+            "total": 90,
+            "percentage": 18.89
+          },
+          {
+            "category": "Media Technology",
+            "rank": 3,
+            "total": 39,
+            "percentage": 7.69
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2007&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=12689&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "684d6998ecb231ce30c10224bd946e2fb0875b6632289ad3a9ac450b327921bb"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "ijicic:2007": {
+      "journal": "ijicic",
+      "year": 2007,
+      "jcr": null,
+      "sjr": null,
+      "issn_status": "original-record",
+      "issn_pending": false
+    },
+    "ivc:2008": {
+      "journal": "ivc",
+      "year": 2008,
+      "jcr": null,
+      "sjr": {
+        "year": 2008,
+        "value": 0.777,
+        "source_id": "25549",
+        "best": {
+          "category": "Electrical and Electronic Engineering",
+          "rank": 118,
+          "total": 462,
+          "percentage": 25.54
+        },
+        "all_categories": [
+          {
+            "category": "Electrical and Electronic Engineering",
+            "rank": 118,
+            "total": 462,
+            "percentage": 25.54
+          },
+          {
+            "category": "Computer Vision and Pattern Recognition",
+            "rank": 15,
+            "total": 43,
+            "percentage": 34.88
+          },
+          {
+            "category": "Signal Processing",
+            "rank": 20,
+            "total": 56,
+            "percentage": 35.71
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2008&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=25549&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "7effb3fa8c50ffaaa75ee72e57446ad32ee8eabe5ac78b0a3f4e32734add76c6"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "expert:2009": {
+      "journal": "expert",
+      "year": 2009,
+      "jcr": null,
+      "sjr": {
+        "year": 2009,
+        "value": 0.922,
+        "source_id": "24201",
+        "best": {
+          "category": "Engineering (miscellaneous)",
+          "rank": 40,
+          "total": 262,
+          "percentage": 15.27
+        },
+        "all_categories": [
+          {
+            "category": "Artificial Intelligence",
+            "rank": 32,
+            "total": 124,
+            "percentage": 25.81
+          },
+          {
+            "category": "Computer Science Applications",
+            "rank": 88,
+            "total": 403,
+            "percentage": 21.84
+          },
+          {
+            "category": "Engineering (miscellaneous)",
+            "rank": 40,
+            "total": 262,
+            "percentage": 15.27
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2009&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=24201&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "9238b792077ef4a5d27fe6e83381a91a70ffd786a8d69676b7c854253a6057c8"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "ijicic:2009": {
+      "journal": "ijicic",
+      "year": 2009,
+      "jcr": null,
+      "sjr": {
+        "year": 2009,
+        "value": 1.048,
+        "source_id": "12000154489",
+        "best": {
+          "category": "Information Systems",
+          "rank": 27,
+          "total": 198,
+          "percentage": 13.64
+        },
+        "all_categories": [
+          {
+            "category": "Information Systems",
+            "rank": 27,
+            "total": 198,
+            "percentage": 13.64
+          },
+          {
+            "category": "Software",
+            "rank": 49,
+            "total": 289,
+            "percentage": 16.96
+          },
+          {
+            "category": "Theoretical Computer Science",
+            "rank": 27,
+            "total": 101,
+            "percentage": 26.73
+          },
+          {
+            "category": "Computational Theory and Mathematics",
+            "rank": 28,
+            "total": 94,
+            "percentage": 29.79
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2009&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=12000154489&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "9238b792077ef4a5d27fe6e83381a91a70ffd786a8d69676b7c854253a6057c8"
+      },
+      "issn_status": "original-record",
+      "issn_pending": false
+    },
+    "fund:2009": {
+      "journal": "fund",
+      "year": 2009,
+      "jcr": null,
+      "sjr": {
+        "year": 2009,
+        "value": 0.428,
+        "source_id": "28474",
+        "best": {
+          "category": "Information Systems",
+          "rank": 85,
+          "total": 198,
+          "percentage": 42.93
+        },
+        "all_categories": [
+          {
+            "category": "Information Systems",
+            "rank": 85,
+            "total": 198,
+            "percentage": 42.93
+          },
+          {
+            "category": "Algebra and Number Theory",
+            "rank": 46,
+            "total": 61,
+            "percentage": 75.41
+          },
+          {
+            "category": "Computational Theory and Mathematics",
+            "rank": 69,
+            "total": 94,
+            "percentage": 73.4
+          },
+          {
+            "category": "Theoretical Computer Science",
+            "rank": 67,
+            "total": 101,
+            "percentage": 66.34
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2009&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=28474&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "9238b792077ef4a5d27fe6e83381a91a70ffd786a8d69676b7c854253a6057c8"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "ijsip:2009": {
+      "journal": "ijsip",
+      "year": 2009,
+      "jcr": null,
+      "sjr": null,
+      "issn_status": "original-record",
+      "issn_pending": false
+    },
+    "ijihmsp:2010": {
+      "journal": "ijihmsp",
+      "year": 2010,
+      "jcr": null,
+      "sjr": null,
+      "issn_status": "original-record",
+      "issn_pending": false
+    },
+    "jss:2010": {
+      "journal": "jss",
+      "year": 2010,
+      "jcr": {
+        "year": 2010,
+        "value": 1.293,
+        "source": "https://github.com/yiluheihei/shiny-JCR/blob/master/data/2010.xlsx",
+        "best": null,
+        "index": null,
+        "status": "verified-jif-only",
+        "snapshot_sha256": "7a7304de50f353ea23d1faa8d323d3840747f09d7853a3cef04625c40dc35ba6"
+      },
+      "sjr": {
+        "year": 2010,
+        "value": 0.589,
+        "source_id": "19309",
+        "best": {
+          "category": "Hardware and Architecture",
+          "rank": 30,
+          "total": 111,
+          "percentage": 27.03
+        },
+        "all_categories": [
+          {
+            "category": "Hardware and Architecture",
+            "rank": 30,
+            "total": 111,
+            "percentage": 27.03
+          },
+          {
+            "category": "Information Systems",
+            "rank": 75,
+            "total": 208,
+            "percentage": 36.06
+          },
+          {
+            "category": "Software",
+            "rank": 107,
+            "total": 304,
+            "percentage": 35.2
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2010&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=19309&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "11d506543b059e53a341092414b5eae710d2f9c04f247878d1f9783eed06291e"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "networks:2011": {
+      "journal": "networks",
+      "year": 2011,
+      "jcr": null,
+      "sjr": {
+        "year": 2011,
+        "value": 0.176,
+        "source_id": "19700186825",
+        "best": {
+          "category": "Computer Networks and Communications",
+          "rank": 153,
+          "total": 196,
+          "percentage": 78.06
+        },
+        "all_categories": [
+          {
+            "category": "Computer Networks and Communications",
+            "rank": 153,
+            "total": 196,
+            "percentage": 78.06
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2011&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=19700186825&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "5f958cac9d855d03f4777e53d4f7ac4d95a7e1f3d05d2cb21fe5fad394a5ebf4"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "communication:2012": {
+      "journal": "communication",
+      "year": 2012,
+      "jcr": null,
+      "sjr": null,
+      "issn_status": "original-record",
+      "issn_pending": false
+    },
+    "aans:2012": {
+      "journal": "aans",
+      "year": 2012,
+      "jcr": null,
+      "sjr": null,
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "mta:2014": {
+      "journal": "mta",
+      "year": 2014,
+      "jcr": {
+        "year": 2014,
+        "value": 1.346,
+        "source": "https://github.com/yiluheihei/shiny-JCR/blob/master/data/2014.xlsx",
+        "best": null,
+        "index": null,
+        "status": "verified-jif-only",
+        "snapshot_sha256": "bd64f1dc44e93be168c77eccdd3dcc518eefdd0ef4fb402f0efd854ed7d0b904"
+      },
+      "sjr": {
+        "year": 2014,
+        "value": 0.376,
+        "source_id": "25627",
+        "best": {
+          "category": "Media Technology",
+          "rank": 14,
+          "total": 47,
+          "percentage": 29.79
+        },
+        "all_categories": [
+          {
+            "category": "Media Technology",
+            "rank": 14,
+            "total": 47,
+            "percentage": 29.79
+          },
+          {
+            "category": "Computer Networks and Communications",
+            "rank": 97,
+            "total": 217,
+            "percentage": 44.7
+          },
+          {
+            "category": "Hardware and Architecture",
+            "rank": 55,
+            "total": 121,
+            "percentage": 45.45
+          },
+          {
+            "category": "Software",
+            "rank": 178,
+            "total": 317,
+            "percentage": 56.15
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2014&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=25627&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "4ee1a5e3b7e224094a6b333a2e29c0bbd1067fa92596825fc435c4bf033cbfec"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "signal:2014": {
+      "journal": "signal",
+      "year": 2014,
+      "jcr": {
+        "year": 2014,
+        "value": 2.209,
+        "source": "https://github.com/yiluheihei/shiny-JCR/blob/master/data/2014.xlsx",
+        "best": null,
+        "index": null,
+        "status": "verified-jif-only",
+        "snapshot_sha256": "bd64f1dc44e93be168c77eccdd3dcc518eefdd0ef4fb402f0efd854ed7d0b904"
+      },
+      "sjr": {
+        "year": 2014,
+        "value": 0.965,
+        "source_id": "25548",
+        "best": {
+          "category": "Electrical and Electronic Engineering",
+          "rank": 91,
+          "total": 565,
+          "percentage": 16.11
+        },
+        "all_categories": [
+          {
+            "category": "Computer Vision and Pattern Recognition",
+            "rank": 10,
+            "total": 61,
+            "percentage": 16.39
+          },
+          {
+            "category": "Control and Systems Engineering",
+            "rank": 47,
+            "total": 200,
+            "percentage": 23.5
+          },
+          {
+            "category": "Electrical and Electronic Engineering",
+            "rank": 91,
+            "total": 565,
+            "percentage": 16.11
+          },
+          {
+            "category": "Signal Processing",
+            "rank": 14,
+            "total": 75,
+            "percentage": 18.67
+          },
+          {
+            "category": "Software",
+            "rank": 61,
+            "total": 317,
+            "percentage": 19.24
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2014&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=25548&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "4ee1a5e3b7e224094a6b333a2e29c0bbd1067fa92596825fc435c4bf033cbfec"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "signal:2015": {
+      "journal": "signal",
+      "year": 2015,
+      "jcr": {
+        "year": 2015,
+        "value": 2.063,
+        "source": "https://github.com/yiluheihei/shiny-JCR/blob/master/data/2015.xlsx",
+        "best": null,
+        "index": null,
+        "status": "verified-jif-only",
+        "snapshot_sha256": "3c922e97d975c47de763f5c944542e011267e7947c5e6c80a6c434c67b49fe3a"
+      },
+      "sjr": {
+        "year": 2015,
+        "value": 0.898,
+        "source_id": "25548",
+        "best": {
+          "category": "Computer Vision and Pattern Recognition",
+          "rank": 9,
+          "total": 60,
+          "percentage": 15.0
+        },
+        "all_categories": [
+          {
+            "category": "Computer Vision and Pattern Recognition",
+            "rank": 9,
+            "total": 60,
+            "percentage": 15.0
+          },
+          {
+            "category": "Control and Systems Engineering",
+            "rank": 51,
+            "total": 207,
+            "percentage": 24.64
+          },
+          {
+            "category": "Electrical and Electronic Engineering",
+            "rank": 103,
+            "total": 574,
+            "percentage": 17.94
+          },
+          {
+            "category": "Signal Processing",
+            "rank": 22,
+            "total": 79,
+            "percentage": 27.85
+          },
+          {
+            "category": "Software",
+            "rank": 68,
+            "total": 317,
+            "percentage": 21.45
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2015&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=25548&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "038e1f007c3d81e8d69b825d3c029eafb441a41e5a3b2597b646afbc0e944742"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "mta:2016": {
+      "journal": "mta",
+      "year": 2016,
+      "jcr": {
+        "year": 2016,
+        "value": 1.53,
+        "source": "https://github.com/yiluheihei/shiny-JCR/blob/master/data/2016.xlsx",
+        "best": null,
+        "index": null,
+        "status": "verified-jif-only",
+        "snapshot_sha256": "83eff85f8a617675fd15bfee7996da7e93babff2539ff8faccdcd664b96feeb8"
+      },
+      "sjr": {
+        "year": 2016,
+        "value": 0.369,
+        "source_id": "25627",
+        "best": {
+          "category": "Media Technology",
+          "rank": 17,
+          "total": 50,
+          "percentage": 34.0
+        },
+        "all_categories": [
+          {
+            "category": "Media Technology",
+            "rank": 17,
+            "total": 50,
+            "percentage": 34.0
+          },
+          {
+            "category": "Computer Networks and Communications",
+            "rank": 96,
+            "total": 232,
+            "percentage": 41.38
+          },
+          {
+            "category": "Hardware and Architecture",
+            "rank": 55,
+            "total": 128,
+            "percentage": 42.97
+          },
+          {
+            "category": "Software",
+            "rank": 163,
+            "total": 317,
+            "percentage": 51.42
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2016&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=25627&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "6049515cfbafb30800a97e568ad1f77e55d0ceab832023dfca087ff711f4321d"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "ijihmsp:2015": {
+      "journal": "ijihmsp",
+      "year": 2015,
+      "jcr": null,
+      "sjr": {
+        "year": 2015,
+        "value": 0.414,
+        "source_id": "21100223313",
+        "best": {
+          "category": "Computer Vision and Pattern Recognition",
+          "rank": 29,
+          "total": 60,
+          "percentage": 48.33
+        },
+        "all_categories": [
+          {
+            "category": "Computer Vision and Pattern Recognition",
+            "rank": 29,
+            "total": 60,
+            "percentage": 48.33
+          },
+          {
+            "category": "Software",
+            "rank": 160,
+            "total": 317,
+            "percentage": 50.47
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2015&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=21100223313&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "038e1f007c3d81e8d69b825d3c029eafb441a41e5a3b2597b646afbc0e944742"
+      },
+      "issn_status": "original-record",
+      "issn_pending": false
+    },
+    "aiss:2015": {
+      "journal": "aiss",
+      "year": 2015,
+      "jcr": null,
+      "sjr": {
+        "year": 2015,
+        "value": 0.111,
+        "source_id": "19700200842",
+        "best": {
+          "category": "Computer Science (miscellaneous)",
+          "rank": 228,
+          "total": 240,
+          "percentage": 95.0
+        },
+        "all_categories": [
+          {
+            "category": "Computer Science (miscellaneous)",
+            "rank": 228,
+            "total": 240,
+            "percentage": 95.0
+          },
+          {
+            "category": "Mathematics (miscellaneous)",
+            "rank": 345,
+            "total": 357,
+            "percentage": 96.64
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2015&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=19700200842&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "038e1f007c3d81e8d69b825d3c029eafb441a41e5a3b2597b646afbc0e944742"
+      },
+      "issn_status": "original-record",
+      "issn_pending": false
+    },
+    "jss:2016": {
+      "journal": "jss",
+      "year": 2016,
+      "jcr": {
+        "year": 2016,
+        "value": 2.444,
+        "source": "https://github.com/yiluheihei/shiny-JCR/blob/master/data/2016.xlsx",
+        "best": null,
+        "index": null,
+        "status": "verified-jif-only",
+        "snapshot_sha256": "83eff85f8a617675fd15bfee7996da7e93babff2539ff8faccdcd664b96feeb8"
+      },
+      "sjr": {
+        "year": 2016,
+        "value": 0.617,
+        "source_id": "19309",
+        "best": {
+          "category": "Hardware and Architecture",
+          "rank": 25,
+          "total": 128,
+          "percentage": 19.53
+        },
+        "all_categories": [
+          {
+            "category": "Hardware and Architecture",
+            "rank": 25,
+            "total": 128,
+            "percentage": 19.53
+          },
+          {
+            "category": "Information Systems",
+            "rank": 75,
+            "total": 242,
+            "percentage": 30.99
+          },
+          {
+            "category": "Software",
+            "rank": 92,
+            "total": 317,
+            "percentage": 29.02
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2016&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=19309&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "6049515cfbafb30800a97e568ad1f77e55d0ceab832023dfca087ff711f4321d"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "mta:2017": {
+      "journal": "mta",
+      "year": 2017,
+      "jcr": {
+        "year": 2017,
+        "value": 1.541,
+        "source": "https://github.com/yiluheihei/shiny-JCR/blob/master/data/2017.xlsx",
+        "best": null,
+        "index": null,
+        "status": "verified-jif-only",
+        "snapshot_sha256": "d207ee7ceabda23253a81932bfb2b88f7ce38a3ccaa4f0737ddd9237f2ff9dde"
+      },
+      "sjr": {
+        "year": 2017,
+        "value": 0.287,
+        "source_id": "25627",
+        "best": {
+          "category": "Media Technology",
+          "rank": 21,
+          "total": 50,
+          "percentage": 42.0
+        },
+        "all_categories": [
+          {
+            "category": "Computer Networks and Communications",
+            "rank": 121,
+            "total": 243,
+            "percentage": 49.79
+          },
+          {
+            "category": "Hardware and Architecture",
+            "rank": 70,
+            "total": 134,
+            "percentage": 52.24
+          },
+          {
+            "category": "Media Technology",
+            "rank": 21,
+            "total": 50,
+            "percentage": 42.0
+          },
+          {
+            "category": "Software",
+            "rank": 196,
+            "total": 318,
+            "percentage": 61.64
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2017&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=25627&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "9c0652dcaa9f405b836b3342cb113bc327d5d00372205ef7d137c493a4d247da"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "ijcse:2016": {
+      "journal": "ijcse",
+      "year": 2016,
+      "jcr": null,
+      "sjr": null,
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "optik:2017": {
+      "journal": "optik",
+      "year": 2017,
+      "jcr": {
+        "year": 2017,
+        "value": 1.191,
+        "source": "https://github.com/yiluheihei/shiny-JCR/blob/master/data/2017.xlsx",
+        "best": null,
+        "index": null,
+        "status": "verified-jif-only",
+        "snapshot_sha256": "d207ee7ceabda23253a81932bfb2b88f7ce38a3ccaa4f0737ddd9237f2ff9dde"
+      },
+      "sjr": {
+        "year": 2017,
+        "value": 0.346,
+        "source_id": "110152",
+        "best": {
+          "category": "Electrical and Electronic Engineering",
+          "rank": 250,
+          "total": 572,
+          "percentage": 43.71
+        },
+        "all_categories": [
+          {
+            "category": "Electrical and Electronic Engineering",
+            "rank": 250,
+            "total": 572,
+            "percentage": 43.71
+          },
+          {
+            "category": "Atomic and Molecular Physics, and Optics",
+            "rank": 94,
+            "total": 152,
+            "percentage": 61.84
+          },
+          {
+            "category": "Electronic, Optical and Magnetic Materials",
+            "rank": 124,
+            "total": 200,
+            "percentage": 62.0
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2017&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=110152&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "9c0652dcaa9f405b836b3342cb113bc327d5d00372205ef7d137c493a4d247da"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "signal:2018": {
+      "journal": "signal",
+      "year": 2018,
+      "jcr": {
+        "year": 2018,
+        "value": 4.086,
+        "source": "https://github.com/yiluheihei/shiny-JCR/blob/master/data/2018.xlsx",
+        "best": null,
+        "index": null,
+        "status": "verified-jif-only",
+        "snapshot_sha256": "9d2c33c1456fc48ab95ec45d3660c37233bc4ae53c492e97477e96009be82f56"
+      },
+      "sjr": {
+        "year": 2018,
+        "value": 0.905,
+        "source_id": "25548",
+        "best": {
+          "category": "Computer Vision and Pattern Recognition",
+          "rank": 9,
+          "total": 66,
+          "percentage": 13.64
+        },
+        "all_categories": [
+          {
+            "category": "Computer Vision and Pattern Recognition",
+            "rank": 9,
+            "total": 66,
+            "percentage": 13.64
+          },
+          {
+            "category": "Control and Systems Engineering",
+            "rank": 52,
+            "total": 220,
+            "percentage": 23.64
+          },
+          {
+            "category": "Electrical and Electronic Engineering",
+            "rank": 96,
+            "total": 596,
+            "percentage": 16.11
+          },
+          {
+            "category": "Signal Processing",
+            "rank": 18,
+            "total": 92,
+            "percentage": 19.57
+          },
+          {
+            "category": "Software",
+            "rank": 52,
+            "total": 323,
+            "percentage": 16.1
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2018&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=25548&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "1e4d5729b177cbcc491e99eb8d649f78d1906a5262869b389849b494822bb6bf"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "symmetry:2017": {
+      "journal": "symmetry",
+      "year": 2017,
+      "jcr": null,
+      "sjr": {
+        "year": 2017,
+        "value": 0.334,
+        "source_id": "21100201542",
+        "best": {
+          "category": "Computer Science (miscellaneous)",
+          "rank": 79,
+          "total": 241,
+          "percentage": 32.78
+        },
+        "all_categories": [
+          {
+            "category": "Computer Science (miscellaneous)",
+            "rank": 79,
+            "total": 241,
+            "percentage": 32.78
+          },
+          {
+            "category": "Chemistry (miscellaneous)",
+            "rank": 204,
+            "total": 370,
+            "percentage": 55.14
+          },
+          {
+            "category": "Mathematics (miscellaneous)",
+            "rank": 222,
+            "total": 359,
+            "percentage": 61.84
+          },
+          {
+            "category": "Physics and Astronomy (miscellaneous)",
+            "rank": 131,
+            "total": 238,
+            "percentage": 55.04
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2017&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=21100201542&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "9c0652dcaa9f405b836b3342cb113bc327d5d00372205ef7d137c493a4d247da"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "symmetry:2018": {
+      "journal": "symmetry",
+      "year": 2018,
+      "jcr": null,
+      "sjr": {
+        "year": 2018,
+        "value": 0.287,
+        "source_id": "21100201542",
+        "best": {
+          "category": "Computer Science (miscellaneous)",
+          "rank": 110,
+          "total": 255,
+          "percentage": 43.14
+        },
+        "all_categories": [
+          {
+            "category": "Computer Science (miscellaneous)",
+            "rank": 110,
+            "total": 255,
+            "percentage": 43.14
+          },
+          {
+            "category": "Chemistry (miscellaneous)",
+            "rank": 226,
+            "total": 371,
+            "percentage": 60.92
+          },
+          {
+            "category": "Mathematics (miscellaneous)",
+            "rank": 232,
+            "total": 372,
+            "percentage": 62.37
+          },
+          {
+            "category": "Physics and Astronomy (miscellaneous)",
+            "rank": 158,
+            "total": 246,
+            "percentage": 64.23
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2018&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=21100201542&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "1e4d5729b177cbcc491e99eb8d649f78d1906a5262869b389849b494822bb6bf"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "mta:2019": {
+      "journal": "mta",
+      "year": 2019,
+      "jcr": {
+        "year": 2019,
+        "value": 2.313,
+        "source": "https://github.com/yiluheihei/shiny-JCR/blob/master/data/2019.xlsx",
+        "best": null,
+        "index": null,
+        "status": "verified-jif-only",
+        "snapshot_sha256": "7c91ffaffe4a7f3981b3e8bbcfb07cf3e557face55222787449ad3405a07ba7f"
+      },
+      "sjr": {
+        "year": 2019,
+        "value": 0.462,
+        "source_id": "25627",
+        "best": {
+          "category": "Media Technology",
+          "rank": 17,
+          "total": 56,
+          "percentage": 30.36
+        },
+        "all_categories": [
+          {
+            "category": "Media Technology",
+            "rank": 17,
+            "total": 56,
+            "percentage": 30.36
+          },
+          {
+            "category": "Computer Networks and Communications",
+            "rank": 108,
+            "total": 290,
+            "percentage": 37.24
+          },
+          {
+            "category": "Hardware and Architecture",
+            "rank": 55,
+            "total": 146,
+            "percentage": 37.67
+          },
+          {
+            "category": "Software",
+            "rank": 150,
+            "total": 337,
+            "percentage": 44.51
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2019&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=25627&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "2123bd48f5beb5a89be8d010bd330542bb29b30d3e995fc54b7dc062f8953245"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "ijase:2019": {
+      "journal": "ijase",
+      "year": 2019,
+      "jcr": null,
+      "sjr": null,
+      "issn_status": "original-record",
+      "issn_pending": false,
+      "identity_pending": true
+    },
+    "computational:2020": {
+      "journal": "computational",
+      "year": 2020,
+      "jcr": null,
+      "sjr": {
+        "year": 2020,
+        "value": 0.291,
+        "source_id": "6100152804",
+        "best": {
+          "category": "Hardware and Architecture",
+          "rank": 85,
+          "total": 142,
+          "percentage": 59.86
+        },
+        "all_categories": [
+          {
+            "category": "Computational Mathematics",
+            "rank": 101,
+            "total": 145,
+            "percentage": 69.66
+          },
+          {
+            "category": "Computational Theory and Mathematics",
+            "rank": 95,
+            "total": 132,
+            "percentage": 71.97
+          },
+          {
+            "category": "Hardware and Architecture",
+            "rank": 85,
+            "total": 142,
+            "percentage": 59.86
+          },
+          {
+            "category": "Modeling and Simulation",
+            "rank": 188,
+            "total": 266,
+            "percentage": 70.68
+          },
+          {
+            "category": "Software",
+            "rank": 219,
+            "total": 340,
+            "percentage": 64.41
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2020&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=6100152804&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "aef8bab9bf239c37a730e6526f761a3c87c71359c609ce3c0c8749cda66dcc57"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "ijase:2020": {
+      "journal": "ijase",
+      "year": 2020,
+      "jcr": null,
+      "sjr": {
+        "year": 2020,
+        "value": 0.171,
+        "source_id": "21100822732",
+        "best": {
+          "category": "Engineering (miscellaneous)",
+          "rank": 265,
+          "total": 346,
+          "percentage": 76.59
+        },
+        "all_categories": [
+          {
+            "category": "Engineering (miscellaneous)",
+            "rank": 265,
+            "total": 346,
+            "percentage": 76.59
+          },
+          {
+            "category": "Agricultural and Biological Sciences (miscellaneous)",
+            "rank": 213,
+            "total": 272,
+            "percentage": 78.31
+          },
+          {
+            "category": "Chemical Engineering (miscellaneous)",
+            "rank": 232,
+            "total": 279,
+            "percentage": 83.15
+          },
+          {
+            "category": "Control and Optimization",
+            "rank": 88,
+            "total": 98,
+            "percentage": 89.8
+          },
+          {
+            "category": "Numerical Analysis",
+            "rank": 54,
+            "total": 59,
+            "percentage": 91.53
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2020&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=21100822732&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "aef8bab9bf239c37a730e6526f761a3c87c71359c609ce3c0c8749cda66dcc57"
+      },
+      "issn_status": "original-record",
+      "issn_pending": false
+    },
+    "access:2020": {
+      "journal": "access",
+      "year": 2020,
+      "jcr": {
+        "year": 2020,
+        "value": 3.367,
+        "source": "https://github.com/bjorn-heilagi/journal-citation-reports-wos/blob/main/datasets/jcr_2020_wos.csv",
+        "best": {
+          "category": "ENGINEERING, ELECTRICAL & ELECTRONIC",
+          "rank": 92,
+          "total": 269,
+          "percentage": 34.2
+        },
+        "all_categories": [
+          {
+            "category": "ENGINEERING, ELECTRICAL & ELECTRONIC",
+            "rank": 92,
+            "total": 269,
+            "percentage": 34.2
+          },
+          {
+            "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS",
+            "rank": 63,
+            "total": 157,
+            "percentage": 40.13
+          },
+          {
+            "category": "TELECOMMUNICATIONS",
+            "rank": 36,
+            "total": 91,
+            "percentage": 39.56
+          }
+        ],
+        "index": "SCIE",
+        "method": "derived competition rank from full annual JCR export; edition-specific before 2023, unified categories from 2023",
+        "status": "verified-derived-rank",
+        "snapshot_sha256": "a29bcb6e5509effb866bd379f7adf77f8d58f979da061828af25c91241ee7d3a"
+      },
+      "sjr": {
+        "year": 2020,
+        "value": 0.587,
+        "source_id": "21100374601",
+        "best": {
+          "category": "Computer Science (miscellaneous)",
+          "rank": 56,
+          "total": 262,
+          "percentage": 21.37
+        },
+        "all_categories": [
+          {
+            "category": "Computer Science (miscellaneous)",
+            "rank": 56,
+            "total": 262,
+            "percentage": 21.37
+          },
+          {
+            "category": "Engineering (miscellaneous)",
+            "rank": 82,
+            "total": 346,
+            "percentage": 23.7
+          },
+          {
+            "category": "Materials Science (miscellaneous)",
+            "rank": 198,
+            "total": 504,
+            "percentage": 39.29
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2020&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=21100374601&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "aef8bab9bf239c37a730e6526f761a3c87c71359c609ce3c0c8749cda66dcc57"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "soft:2021": {
+      "journal": "soft",
+      "year": 2021,
+      "jcr": {
+        "year": 2021,
+        "value": 3.732,
+        "source": "https://github.com/bjorn-heilagi/journal-citation-reports-wos/blob/main/datasets/jcr_2021_wos.csv",
+        "best": {
+          "category": "COMPUTER SCIENCE, ARTIFICIAL INTELLIGENCE",
+          "rank": 61,
+          "total": 140,
+          "percentage": 43.57
+        },
+        "all_categories": [
+          {
+            "category": "COMPUTER SCIENCE, ARTIFICIAL INTELLIGENCE",
+            "rank": 61,
+            "total": 140,
+            "percentage": 43.57
+          },
+          {
+            "category": "COMPUTER SCIENCE, INTERDISCIPLINARY APPLICATIONS",
+            "rank": 53,
+            "total": 110,
+            "percentage": 48.18
+          }
+        ],
+        "index": "SCIE",
+        "method": "derived competition rank from full annual JCR export; edition-specific before 2023, unified categories from 2023",
+        "status": "verified-derived-rank",
+        "snapshot_sha256": "518854d45e90f810520a2c2437142dc69a957a18df992124fd9ce638ad86a7fa"
+      },
+      "sjr": {
+        "year": 2021,
+        "value": 0.879,
+        "source_id": "28554",
+        "best": {
+          "category": "Geometry and Topology",
+          "rank": 25,
+          "total": 94,
+          "percentage": 26.6
+        },
+        "all_categories": [
+          {
+            "category": "Geometry and Topology",
+            "rank": 25,
+            "total": 94,
+            "percentage": 26.6
+          },
+          {
+            "category": "Software",
+            "rank": 120,
+            "total": 355,
+            "percentage": 33.8
+          },
+          {
+            "category": "Theoretical Computer Science",
+            "rank": 38,
+            "total": 119,
+            "percentage": 31.93
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2021&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=28554&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "0bcaa2738fb95793da7d91a5cfd90a1b147dc3c2a9f46509538fd265470ae8a4"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "embedded:2020": {
+      "journal": "embedded",
+      "year": 2020,
+      "jcr": null,
+      "sjr": {
+        "year": 2020,
+        "value": 0.239,
+        "source_id": "12100157172",
+        "best": {
+          "category": "Hardware and Architecture",
+          "rank": 104,
+          "total": 142,
+          "percentage": 73.24
+        },
+        "all_categories": [
+          {
+            "category": "Hardware and Architecture",
+            "rank": 104,
+            "total": 142,
+            "percentage": 73.24
+          },
+          {
+            "category": "Software",
+            "rank": 251,
+            "total": 340,
+            "percentage": 73.82
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2020&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=12100157172&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "aef8bab9bf239c37a730e6526f761a3c87c71359c609ce3c0c8749cda66dcc57"
+      },
+      "issn_status": "original-record",
+      "issn_pending": false
+    },
+    "joc:2021": {
+      "journal": "joc",
+      "year": 2021,
+      "jcr": null,
+      "sjr": null,
+      "issn_status": "original-record",
+      "issn_pending": false
+    },
+    "entropy:2021": {
+      "journal": "entropy",
+      "year": 2021,
+      "jcr": {
+        "year": 2021,
+        "value": 2.738,
+        "source": "https://github.com/bjorn-heilagi/journal-citation-reports-wos/blob/main/datasets/jcr_2021_wos.csv",
+        "best": {
+          "category": "PHYSICS, MULTIDISCIPLINARY",
+          "rank": 39,
+          "total": 83,
+          "percentage": 46.99
+        },
+        "all_categories": [
+          {
+            "category": "PHYSICS, MULTIDISCIPLINARY",
+            "rank": 39,
+            "total": 83,
+            "percentage": 46.99
+          }
+        ],
+        "index": "SCIE",
+        "method": "derived competition rank from full annual JCR export; edition-specific before 2023, unified categories from 2023",
+        "status": "verified-derived-rank",
+        "snapshot_sha256": "518854d45e90f810520a2c2437142dc69a957a18df992124fd9ce638ad86a7fa"
+      },
+      "sjr": {
+        "year": 2021,
+        "value": 0.553,
+        "source_id": "13715",
+        "best": {
+          "category": "Physics and Astronomy (miscellaneous)",
+          "rank": 101,
+          "total": 280,
+          "percentage": 36.07
+        },
+        "all_categories": [
+          {
+            "category": "Electrical and Electronic Engineering",
+            "rank": 242,
+            "total": 630,
+            "percentage": 38.41
+          },
+          {
+            "category": "Information Systems",
+            "rank": 148,
+            "total": 328,
+            "percentage": 45.12
+          },
+          {
+            "category": "Mathematical Physics",
+            "rank": 31,
+            "total": 68,
+            "percentage": 45.59
+          },
+          {
+            "category": "Physics and Astronomy (miscellaneous)",
+            "rank": 101,
+            "total": 280,
+            "percentage": 36.07
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2021&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=13715&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "0bcaa2738fb95793da7d91a5cfd90a1b147dc3c2a9f46509538fd265470ae8a4"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "ijase:2021": {
+      "journal": "ijase",
+      "year": 2021,
+      "jcr": null,
+      "sjr": {
+        "year": 2021,
+        "value": 0.211,
+        "source_id": "21100822732",
+        "best": {
+          "category": "Agricultural and Biological Sciences (miscellaneous)",
+          "rank": 197,
+          "total": 306,
+          "percentage": 64.38
+        },
+        "all_categories": [
+          {
+            "category": "Agricultural and Biological Sciences (miscellaneous)",
+            "rank": 197,
+            "total": 306,
+            "percentage": 64.38
+          },
+          {
+            "category": "Chemical Engineering (miscellaneous)",
+            "rank": 222,
+            "total": 288,
+            "percentage": 77.08
+          },
+          {
+            "category": "Engineering (miscellaneous)",
+            "rank": 261,
+            "total": 384,
+            "percentage": 67.97
+          },
+          {
+            "category": "Control and Optimization",
+            "rank": 91,
+            "total": 106,
+            "percentage": 85.85
+          },
+          {
+            "category": "Numerical Analysis",
+            "rank": 61,
+            "total": 67,
+            "percentage": 91.04
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2021&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=21100822732&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "0bcaa2738fb95793da7d91a5cfd90a1b147dc3c2a9f46509538fd265470ae8a4"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "embedded:2021": {
+      "journal": "embedded",
+      "year": 2021,
+      "jcr": null,
+      "sjr": {
+        "year": 2021,
+        "value": 0.277,
+        "source_id": "12100157172",
+        "best": {
+          "category": "Hardware and Architecture",
+          "rank": 118,
+          "total": 147,
+          "percentage": 80.27
+        },
+        "all_categories": [
+          {
+            "category": "Hardware and Architecture",
+            "rank": 118,
+            "total": 147,
+            "percentage": 80.27
+          },
+          {
+            "category": "Software",
+            "rank": 291,
+            "total": 355,
+            "percentage": 81.97
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2021&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=12100157172&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "0bcaa2738fb95793da7d91a5cfd90a1b147dc3c2a9f46509538fd265470ae8a4"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "symmetry:2022": {
+      "journal": "symmetry",
+      "year": 2022,
+      "jcr": {
+        "year": 2022,
+        "value": 2.7,
+        "source": "https://github.com/bjorn-heilagi/journal-citation-reports-wos/blob/main/datasets/jcr_2022_wos.csv",
+        "best": {
+          "category": "MULTIDISCIPLINARY SCIENCES",
+          "rank": 28,
+          "total": 65,
+          "percentage": 43.08
+        },
+        "all_categories": [
+          {
+            "category": "MULTIDISCIPLINARY SCIENCES",
+            "rank": 28,
+            "total": 65,
+            "percentage": 43.08
+          }
+        ],
+        "index": "SCIE",
+        "method": "derived competition rank from full annual JCR export; edition-specific before 2023, unified categories from 2023",
+        "status": "verified-derived-rank",
+        "snapshot_sha256": "cb92515dd39724864bb063ddd55a79fa1a82b01c5cbf03ec327800d93e4274b8"
+      },
+      "sjr": {
+        "year": 2022,
+        "value": 0.483,
+        "source_id": "21100201542",
+        "best": {
+          "category": "Computer Science (miscellaneous)",
+          "rank": 111,
+          "total": 301,
+          "percentage": 36.88
+        },
+        "all_categories": [
+          {
+            "category": "Chemistry (miscellaneous)",
+            "rank": 174,
+            "total": 436,
+            "percentage": 39.91
+          },
+          {
+            "category": "Computer Science (miscellaneous)",
+            "rank": 111,
+            "total": 301,
+            "percentage": 36.88
+          },
+          {
+            "category": "Mathematics (miscellaneous)",
+            "rank": 166,
+            "total": 427,
+            "percentage": 38.88
+          },
+          {
+            "category": "Physics and Astronomy (miscellaneous)",
+            "rank": 116,
+            "total": 293,
+            "percentage": 39.59
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2022&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=21100201542&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "7caf241b45eab22c5c935600fa8db284fea4843add14785ed881a1f8e2fd6bd3"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "jisa:2022": {
+      "journal": "jisa",
+      "year": 2022,
+      "jcr": {
+        "year": 2022,
+        "value": 5.6,
+        "source": "https://github.com/bjorn-heilagi/journal-citation-reports-wos/blob/main/datasets/jcr_2022_wos.csv",
+        "best": {
+          "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS",
+          "rank": 39,
+          "total": 152,
+          "percentage": 25.66
+        },
+        "all_categories": [
+          {
+            "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS",
+            "rank": 39,
+            "total": 152,
+            "percentage": 25.66
+          }
+        ],
+        "index": "SCIE",
+        "method": "derived competition rank from full annual JCR export; edition-specific before 2023, unified categories from 2023",
+        "status": "verified-derived-rank",
+        "snapshot_sha256": "cb92515dd39724864bb063ddd55a79fa1a82b01c5cbf03ec327800d93e4274b8"
+      },
+      "sjr": {
+        "year": 2022,
+        "value": 1.279,
+        "source_id": "21100332403",
+        "best": {
+          "category": "Safety, Risk, Reliability and Quality",
+          "rank": 17,
+          "total": 172,
+          "percentage": 9.88
+        },
+        "all_categories": [
+          {
+            "category": "Computer Networks and Communications",
+            "rank": 56,
+            "total": 343,
+            "percentage": 16.33
+          },
+          {
+            "category": "Safety, Risk, Reliability and Quality",
+            "rank": 17,
+            "total": 172,
+            "percentage": 9.88
+          },
+          {
+            "category": "Software",
+            "rank": 54,
+            "total": 370,
+            "percentage": 14.59
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2022&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=21100332403&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "7caf241b45eab22c5c935600fa8db284fea4843add14785ed881a1f8e2fd6bd3"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "access:2023": {
+      "journal": "access",
+      "year": 2023,
+      "jcr": {
+        "year": 2023,
+        "value": 3.4,
+        "source": "https://github.com/bjorn-heilagi/journal-citation-reports-wos/blob/main/datasets/jcr_2023_wos.csv",
+        "best": {
+          "category": "ENGINEERING, ELECTRICAL & ELECTRONIC",
+          "rank": 104,
+          "total": 311,
+          "percentage": 33.44
+        },
+        "all_categories": [
+          {
+            "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS",
+            "rank": 78,
+            "total": 225,
+            "percentage": 34.67
+          },
+          {
+            "category": "ENGINEERING, ELECTRICAL & ELECTRONIC",
+            "rank": 104,
+            "total": 311,
+            "percentage": 33.44
+          },
+          {
+            "category": "TELECOMMUNICATIONS",
+            "rank": 41,
+            "total": 106,
+            "percentage": 38.68
+          }
+        ],
+        "index": null,
+        "method": "derived competition rank from full annual JCR export; edition-specific before 2023, unified categories from 2023",
+        "status": "verified-derived-rank",
+        "snapshot_sha256": "326b1080778f4e9be00ce6f8ee1405ca7bdfb722c8975e1fe740bf287871d8b0"
+      },
+      "sjr": {
+        "year": 2023,
+        "value": 0.96,
+        "source_id": "21100374601",
+        "best": {
+          "category": "Engineering (miscellaneous)",
+          "rank": 66,
+          "total": 446,
+          "percentage": 14.8
+        },
+        "all_categories": [
+          {
+            "category": "Computer Science (miscellaneous)",
+            "rank": 52,
+            "total": 319,
+            "percentage": 16.3
+          },
+          {
+            "category": "Engineering (miscellaneous)",
+            "rank": 66,
+            "total": 446,
+            "percentage": 14.8
+          },
+          {
+            "category": "Materials Science (miscellaneous)",
+            "rank": 139,
+            "total": 592,
+            "percentage": 23.48
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2023&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=21100374601&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "a3b0b4e0b1d6e8529193f20ecd8f333ea53e70aae3fff3ae56a86083a51db7be"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "education:2024": {
+      "journal": "education",
+      "year": 2024,
+      "jcr": {
+        "year": 2024,
+        "value": 2.8,
+        "source": "https://github.com/hitfyd/ShowJCR/blob/master/中科院分区表及JCR原始数据文件/JCR2024-UTF8.csv",
+        "best": {
+          "category": "EDUCATION & EDUCATIONAL RESEARCH",
+          "rank": 111,
+          "total": 756,
+          "percentage": 14.68,
+          "quartile": "Q1"
+        },
+        "all_categories": [
+          {
+            "category": "EDUCATION & EDUCATIONAL RESEARCH",
+            "rank": 111,
+            "total": 756,
+            "percentage": 14.68,
+            "quartile": "Q1"
+          }
+        ],
+        "index": "ESCI",
+        "status": "verified-export",
+        "snapshot_sha256": "b7baeefc9293efc795906e835a999ebf65190852cbe80a60ea9493777920b027"
+      },
+      "sjr": {
+        "year": 2024,
+        "value": 0.751,
+        "source_id": "4100151705",
+        "best": {
+          "category": "Communication",
+          "rank": 91,
+          "total": 497,
+          "percentage": 18.31
+        },
+        "all_categories": [
+          {
+            "category": "Communication",
+            "rank": 91,
+            "total": 497,
+            "percentage": 18.31
+          },
+          {
+            "category": "Education",
+            "rank": 364,
+            "total": 1536,
+            "percentage": 23.7
+          },
+          {
+            "category": "Computer Science Applications",
+            "rank": 251,
+            "total": 798,
+            "percentage": 31.45
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2024&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=4100151705&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "14532f6f1cc8d4e6d9e1cf654b784bf391eeddbde09b86f23fd8800669ab5717"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "visual:2024": {
+      "journal": "visual",
+      "year": 2024,
+      "jcr": {
+        "year": 2024,
+        "value": 2.9,
+        "source": "https://github.com/hitfyd/ShowJCR/blob/master/中科院分区表及JCR原始数据文件/JCR2024-UTF8.csv",
+        "best": {
+          "category": "COMPUTER SCIENCE, SOFTWARE ENGINEERING",
+          "rank": 48,
+          "total": 128,
+          "percentage": 37.5,
+          "quartile": "Q2"
+        },
+        "all_categories": [
+          {
+            "category": "COMPUTER SCIENCE, SOFTWARE ENGINEERING",
+            "rank": 48,
+            "total": 128,
+            "percentage": 37.5,
+            "quartile": "Q2"
+          }
+        ],
+        "index": "SCIE",
+        "status": "verified-export",
+        "snapshot_sha256": "b7baeefc9293efc795906e835a999ebf65190852cbe80a60ea9493777920b027"
+      },
+      "sjr": {
+        "year": 2024,
+        "value": 0.637,
+        "source_id": "26146",
+        "best": {
+          "category": "Computer Graphics and Computer-Aided Design",
+          "rank": 28,
+          "total": 102,
+          "percentage": 27.45
+        },
+        "all_categories": [
+          {
+            "category": "Computer Graphics and Computer-Aided Design",
+            "rank": 28,
+            "total": 102,
+            "percentage": 27.45
+          },
+          {
+            "category": "Computer Vision and Pattern Recognition",
+            "rank": 33,
+            "total": 101,
+            "percentage": 32.67
+          },
+          {
+            "category": "Software",
+            "rank": 150,
+            "total": 376,
+            "percentage": 39.89
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2024&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=26146&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "14532f6f1cc8d4e6d9e1cf654b784bf391eeddbde09b86f23fd8800669ab5717"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "mta:2024": {
+      "journal": "mta",
+      "year": 2024,
+      "jcr": null,
+      "sjr": {
+        "year": 2024,
+        "value": 0.777,
+        "source_id": "25627",
+        "best": {
+          "category": "Media Technology",
+          "rank": 13,
+          "total": 55,
+          "percentage": 23.64
+        },
+        "all_categories": [
+          {
+            "category": "Media Technology",
+            "rank": 13,
+            "total": 55,
+            "percentage": 23.64
+          },
+          {
+            "category": "Computer Networks and Communications",
+            "rank": 110,
+            "total": 371,
+            "percentage": 29.65
+          },
+          {
+            "category": "Hardware and Architecture",
+            "rank": 52,
+            "total": 164,
+            "percentage": 31.71
+          },
+          {
+            "category": "Software",
+            "rank": 114,
+            "total": 376,
+            "percentage": 30.32
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2024&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=25627&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "14532f6f1cc8d4e6d9e1cf654b784bf391eeddbde09b86f23fd8800669ab5717"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "signal:2025": {
+      "journal": "signal",
+      "year": 2025,
+      "jcr": {
+        "year": 2025,
+        "value": 3.7,
+        "source": "https://github.com/hitfyd/ShowJCR/blob/master/中科院分区表及JCR原始数据文件/JCR2025-UTF8.csv",
+        "best": {
+          "category": "ENGINEERING, ELECTRICAL & ELECTRONIC",
+          "rank": 137,
+          "total": 369,
+          "percentage": 37.13,
+          "quartile": "Q2"
+        },
+        "all_categories": [
+          {
+            "category": "ENGINEERING, ELECTRICAL & ELECTRONIC",
+            "rank": 137,
+            "total": 369,
+            "percentage": 37.13,
+            "quartile": "Q2"
+          }
+        ],
+        "index": "SCIE",
+        "status": "verified-export",
+        "snapshot_sha256": "e9a0402f505264a796615bcec697f843af08dbce023ce67164c0f6f4709207c4"
+      },
+      "sjr": {
+        "year": 2025,
+        "value": 0.797,
+        "source_id": "25548",
+        "best": {
+          "category": "Computer Vision and Pattern Recognition",
+          "rank": 31,
+          "total": 128,
+          "percentage": 24.22
+        },
+        "all_categories": [
+          {
+            "category": "Computer Vision and Pattern Recognition",
+            "rank": 31,
+            "total": 128,
+            "percentage": 24.22
+          },
+          {
+            "category": "Electrical and Electronic Engineering",
+            "rank": 200,
+            "total": 779,
+            "percentage": 25.67
+          },
+          {
+            "category": "Signal Processing",
+            "rank": 33,
+            "total": 129,
+            "percentage": 25.58
+          },
+          {
+            "category": "Control and Systems Engineering",
+            "rank": 84,
+            "total": 299,
+            "percentage": 28.09
+          },
+          {
+            "category": "Software",
+            "rank": 113,
+            "total": 387,
+            "percentage": 29.2
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2025&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=25548&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "7d34732ffe316ce9b248ca1dfa0fa6d79d2932cd0b51d9d2a803b6bd8c4b0bc0"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "jisa:2025": {
+      "journal": "jisa",
+      "year": 2025,
+      "jcr": {
+        "year": 2025,
+        "value": 4.4,
+        "source": "https://github.com/hitfyd/ShowJCR/blob/master/中科院分区表及JCR原始数据文件/JCR2025-UTF8.csv",
+        "best": {
+          "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS",
+          "rank": 94,
+          "total": 266,
+          "percentage": 35.34,
+          "quartile": "Q2"
+        },
+        "all_categories": [
+          {
+            "category": "COMPUTER SCIENCE, INFORMATION SYSTEMS",
+            "rank": 94,
+            "total": 266,
+            "percentage": 35.34,
+            "quartile": "Q2"
+          }
+        ],
+        "index": "SCIE",
+        "status": "verified-export",
+        "snapshot_sha256": "e9a0402f505264a796615bcec697f843af08dbce023ce67164c0f6f4709207c4"
+      },
+      "sjr": {
+        "year": 2025,
+        "value": 0.905,
+        "source_id": "21100332403",
+        "best": {
+          "category": "Safety, Risk, Reliability and Quality",
+          "rank": 38,
+          "total": 215,
+          "percentage": 17.67
+        },
+        "all_categories": [
+          {
+            "category": "Computer Networks and Communications",
+            "rank": 87,
+            "total": 414,
+            "percentage": 21.01
+          },
+          {
+            "category": "Safety, Risk, Reliability and Quality",
+            "rank": 38,
+            "total": 215,
+            "percentage": 17.67
+          },
+          {
+            "category": "Software",
+            "rank": 96,
+            "total": 387,
+            "percentage": 24.81
+          }
+        ],
+        "source": "https://www.scimagojr.com/journalrank.php?year=2025&out=xls",
+        "profile": "https://www.scimagojr.com/journalsearch.php?q=21100332403&tip=sid",
+        "method": "derived competition rank within each category, journal sources only with nonempty SJR in the annual CSV",
+        "snapshot_sha256": "7d34732ffe316ce9b248ca1dfa0fa6d79d2932cd0b51d9d2a803b6bd8c4b0bc0"
+      },
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "ccisa:2007": {
+      "journal": "ccisa",
+      "year": 2007,
+      "jcr": null,
+      "sjr": null,
+      "issn_status": "original-record",
+      "issn_pending": false
+    },
+    "ijait:2008": {
+      "journal": "ijait",
+      "year": 2008,
+      "jcr": null,
+      "sjr": null,
+      "issn_status": "original-record",
+      "issn_pending": false
+    },
+    "ccisa:2009": {
+      "journal": "ccisa",
+      "year": 2009,
+      "jcr": null,
+      "sjr": null,
+      "issn_status": "original-record",
+      "issn_pending": false
+    },
+    "chaoyang:2009": {
+      "journal": "chaoyang",
+      "year": 2009,
+      "jcr": null,
+      "sjr": null,
+      "issn_status": "original-record",
+      "issn_pending": false
+    },
+    "joc:2010": {
+      "journal": "joc",
+      "year": 2010,
+      "jcr": null,
+      "sjr": null,
+      "issn_status": "source-found",
+      "issn_pending": false
+    },
+    "chaoyang:2010": {
+      "journal": "chaoyang",
+      "year": 2010,
+      "jcr": null,
+      "sjr": null,
+      "issn_status": "original-record",
+      "issn_pending": false
+    },
+    "medical:2010": {
+      "journal": "medical",
+      "year": 2010,
+      "jcr": null,
+      "sjr": null,
+      "issn_status": "original-record",
+      "issn_pending": true
+    },
+    "ijait:2011": {
+      "journal": "ijait",
+      "year": 2011,
+      "jcr": null,
+      "sjr": null,
+      "issn_status": "original-record",
+      "issn_pending": false
+    },
+    "ccisa:2012": {
+      "journal": "ccisa",
+      "year": 2012,
+      "jcr": null,
+      "sjr": null,
+      "issn_status": "original-record",
+      "issn_pending": false
+    },
+    "ijait:2012": {
+      "journal": "ijait",
+      "year": 2012,
+      "jcr": null,
+      "sjr": null,
+      "issn_status": "original-record",
+      "issn_pending": false
+    },
+    "society:2013": {
+      "journal": "society",
+      "year": 2013,
+      "jcr": null,
+      "sjr": null,
+      "issn_status": "original-record",
+      "issn_pending": false
+    },
+    "ijait:2013": {
+      "journal": "ijait",
+      "year": 2013,
+      "jcr": null,
+      "sjr": null,
+      "issn_status": "original-record",
+      "issn_pending": false
+    },
+    "ijait:2014": {
+      "journal": "ijait",
+      "year": 2014,
+      "jcr": null,
+      "sjr": null,
+      "issn_status": "original-record",
+      "issn_pending": false
+    },
+    "ijait:2015": {
+      "journal": "ijait",
+      "year": 2015,
+      "jcr": null,
+      "sjr": null,
+      "issn_status": "original-record",
+      "issn_pending": false
+    },
+    "ijait:2016": {
+      "journal": "ijait",
+      "year": 2016,
+      "jcr": null,
+      "sjr": null,
+      "issn_status": "original-record",
+      "issn_pending": false
+    },
+    "ijait:2017": {
+      "journal": "ijait",
+      "year": 2017,
+      "jcr": null,
+      "sjr": null,
+      "issn_status": "original-record",
+      "issn_pending": false
+    },
+    "ijait:2018": {
+      "journal": "ijait",
+      "year": 2018,
+      "jcr": null,
+      "sjr": null,
+      "issn_status": "original-record",
+      "issn_pending": false
+    },
+    "ccisa:2018": {
+      "journal": "ccisa",
+      "year": 2018,
+      "jcr": null,
+      "sjr": null,
+      "issn_status": "original-record",
+      "issn_pending": false
+    }
+  },
+  "method": {
+    "year": "Use final print/volume publication year when available, otherwise the original recorded publication year; never use acceptance year as a new JIF year without publication evidence.",
+    "best_category": "Minimize rank/total within the same year; do not compare raw ranks across unequal category sizes.",
+    "sjr_rank": "Derived competition ranking, journals only; same SJR share rank. This is a reproducible calculation from the annual SCImago CSV, not a claim of official displayed ranks.",
+    "jcr_rank": "Derived ranks are explicitly labelled. Source-export ranks are used only when the rank/category pairing is unambiguous. Missing same-year data stays null and does not mean zero or non-indexed.",
+    "issn": "Original ISSNs retained unless publisher/Crossref metadata provides a verified addition; missing journal identities remain pending."
+  }
+}

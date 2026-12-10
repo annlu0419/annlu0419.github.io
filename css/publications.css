@@ -1,0 +1,65 @@
+.publications-page {
+  width: min(1100px, calc(100% - 40px));
+  margin: 0 auto;
+  padding: 28px 0 48px;
+  overflow-wrap: anywhere;
+}
+.publications-page h1 { margin: 0 0 6px; font-size: clamp(25px, 4vw, 36px); line-height: 1.35; }
+.publications-page h1 span { display: inline-block; font-size: .65em; color: #536171; }
+.publications-intro > p { color: #536171; margin: 0 0 18px; }
+.publication-statistics { display: grid; grid-template-columns: repeat(5, 1fr); gap: 12px; margin: 24px 0 12px; }
+.stat-card { padding: 18px; border: 1px solid #dce3ec; border-radius: 12px; background: #fff; }
+.stat-card dt { font-size: 14px; color: #536171; }
+.stat-card dd { margin: 3px 0 0; color: #182e48; font-size: 30px; line-height: 1.3; font-weight: 700; }
+.stat-card:last-child { background: #182e48; }
+.stat-card:last-child dt, .stat-card:last-child dd { color: #fff; }
+.statistics-note { font-size: 13px; }
+.publication-navigation { display: flex; flex-wrap: wrap; gap: 9px; margin: 20px 0; }
+.publication-navigation a { padding: 6px 12px; background: #fff; border: 1px solid #dce3ec; border-radius: 7px; font-size: 14px; }
+.publication-navigation a:hover { background: #e9f0f8; }
+.publication-navigation span { margin-left: 6px; font-weight: 700; }
+.metrics-method { margin-bottom: 22px; padding: 12px 16px; background: #edf2f7; border-radius: 9px; font-size: 14px; color: #435367; }
+.metrics-method summary, .journal-metadata summary { cursor: pointer; }
+.metrics-method p { margin: 9px 0; }
+.publication-section { margin: 24px 0; padding: 24px; background: #fff; border: 1px solid #dce3ec; border-radius: 14px; scroll-margin-top: 150px; }
+.publication-section h2 { margin: 0 0 20px; font-size: 22px; line-height: 1.4; color: #182e48; }
+.publication-section h2 span { display: inline-block; font-size: 14px; font-weight: 400; color: #66768a; }
+.publication-list { margin: 0; padding-left: 28px; }
+.publication-item { padding: 0 0 18px 5px; margin: 0 0 18px; border-bottom: 1px solid #e5eaf0; scroll-margin-top: 150px; }
+.publication-item:last-child { padding-bottom: 0; margin-bottom: 0; border-bottom: 0; }
+.publication-item::marker { color: #66768a; font-variant-numeric: tabular-nums; }
+.publication-citation { margin: 0; line-height: 1.9; font-size: 15px; }
+.publication-title { font-weight: 600; }
+.publication-item a { color: #1e619c; text-decoration: underline; text-underline-offset: 3px; }
+.publication-item a:hover { color: #123c61; }
+.publication-note { margin: 7px 0; color: #7b5c25; font-size: 13px; }
+.publication-source { white-space: normal; font-size: 13px; }
+.journal-metadata { margin-top: 9px; background: #f6f8fb; border-radius: 7px; padding: 9px 12px; font-size: 13px; color: #536171; }
+.journal-metadata summary { line-height: 1.7; }
+.journal-metadata dl { margin: 10px 0 0; }
+.journal-metadata dl > div { display: grid; grid-template-columns: 105px minmax(0, 1fr); gap: 10px; padding: 7px 0; border-top: 1px solid #e0e6ef; }
+.journal-metadata dt { font-weight: 600; }
+.journal-metadata dd { margin: 0; }
+.pending-section { border-color: #d8bd88; }
+.publications-page a:focus-visible, .publications-page summary:focus-visible { outline: 3px solid #367fc1; outline-offset: 3px; }
+@media (max-width: 640px) {
+  .publications-page { width: calc(100% - 24px); padding-top: 20px; }
+  .publication-statistics { grid-template-columns: repeat(2, 1fr); gap: 8px; }
+  .stat-card { padding: 12px; }
+  .stat-card:last-child { grid-column: span 2; }
+  .publication-section { padding: 18px 12px; }
+  .publication-section, .publication-item { scroll-margin-top: 240px; }
+  .publication-section h2 { font-size: 19px; }
+  .publication-section h2 span { display: block; margin-top: 4px; }
+  .publication-list { padding-left: 24px; }
+  .publication-citation { font-size: 14px; }
+  .journal-metadata dl > div { grid-template-columns: 1fr; gap: 2px; }
+}
+@media print {
+  #header, #footer, .publication-navigation { display: none; }
+  .publications-page { width: 100%; padding: 0; }
+  .publication-section { padding: 12px 0; border: 0; }
+  .stat-card, .stat-card:last-child { background: #fff; }
+  .stat-card:last-child dt, .stat-card:last-child dd { color: #182e48; }
+  .publication-item { break-inside: avoid; }
+}
