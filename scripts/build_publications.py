@@ -102,8 +102,6 @@ def build():
         unit = '本' if key == 'book' else '篇'
         sections.append(f'<section class="publication-section" id="{key}" aria-labelledby="{key}-heading"><h2 id="{key}-heading">{label}: <span>{zh} · {len(selected)} {unit}</span></h2><ol class="publication-list">\n{body}\n</ol></section>')
     pending = [r for r in records if r['category'] == 'pending']
-    if pending:
-        sections.append(f'<section class="publication-section pending-section" id="pending"><h2>其他紀錄 <span>{len(pending)} 筆</span></h2><ol class="publication-list">' + '\n'.join(render_record(r, database) for r in pending) + '</ol></section>')
     output = '''<!DOCTYPE html>
 <html lang="zh-Hant">
 <head>

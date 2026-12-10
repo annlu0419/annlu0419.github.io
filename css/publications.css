@@ -35,7 +35,6 @@
 .journal-metadata dl > div { display: grid; grid-template-columns: 105px minmax(0, 1fr); gap: 10px; padding: 7px 0; border-top: 1px solid #e0e6ef; }
 .journal-metadata dt { font-weight: 600; }
 .journal-metadata dd { margin: 0; }
-.pending-section { border-color: #d8bd88; }
 .publications-page a:focus-visible, .publications-page summary:focus-visible { outline: 3px solid #367fc1; outline-offset: 3px; }
 @media (max-width: 640px) {
   .publications-page { width: calc(100% - 24px); padding-top: 20px; }
