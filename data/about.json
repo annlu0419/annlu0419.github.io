@@ -5529,6 +5529,25 @@
             2
           ],
           "links": []
+        },
+        {
+          "id": "academic-service-172",
+          "text": "2026年，擔任國立臺南護理專科學校「2026 國南護 AI 創藝無限：生成式 AI 圖像與影音創作競賽」評審委員。",
+          "sort_date": [
+            2026,
+            0,
+            0
+          ],
+          "links": [
+            {
+              "url": "https://ai-contest-2026.iitmlab.tw/",
+              "label": "競賽官網"
+            },
+            {
+              "url": "https://ai-expo-2026.iitmlab.tw/",
+              "label": "決賽成果暨3D線上展覽館"
+            }
+          ]
         }
       ]
     },
