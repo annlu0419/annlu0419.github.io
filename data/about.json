@@ -7561,6 +7561,29 @@
         "類別",
         "日期"
       ]
+    },
+    {
+      "id": "workshop-chairs",
+      "title": "Workshop Chairs",
+      "group": "activities",
+      "kind": "list",
+      "items": [
+        {
+          "id": "workshop-chairs-1",
+          "text": "2026年，擔任 International Conference on Trustworthy AI and Intelligent IoT Systems（TAIIS 2026）Workshop Chair，臺中，臺灣。（2026/12/3–2026/12/5）",
+          "sort_date": [
+            2026,
+            12,
+            3
+          ],
+          "links": [
+            {
+              "url": "https://cyber-conf.com/taiis2026/committees",
+              "label": "會議委員會官網"
+            }
+          ]
+        }
+      ]
     }
   ]
 }

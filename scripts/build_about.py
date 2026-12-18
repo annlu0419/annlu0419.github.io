@@ -9,7 +9,7 @@ GROUPS = [
     ('experience', '學經歷', ['employment', 'education']),
     ('services', '學術與校務服務', ['academic-service', 'department-service']),
     ('projects', '研究與合作', ['research-projects', 'industry-projects', 'ministry-projects', 'university-projects', 'supported-projects', 'patents']),
-    ('activities', '學術活動', ['program-chair', 'program-member', 'advisory-chair', 'session-chair', 'invited-speaker', 'tutorial-speaker', 'editorial-board', 'guest-editor', 'session-organizer', 'journal-review', 'conference-review', 'conference-attendance']),
+    ('activities', '學術活動', ['workshop-chairs', 'program-chair', 'program-member', 'advisory-chair', 'session-chair', 'invited-speaker', 'tutorial-speaker', 'editorial-board', 'guest-editor', 'session-organizer', 'journal-review', 'conference-review', 'conference-attendance']),
     ('honors', '榮譽與獎勵', ['academic-honors', 'university-awards']),
     ('engagement', '指導與專業參與', ['student-exhibitions', 'directorships', 'memberships', 'certifications']),
 ]
